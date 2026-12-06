@@ -210,11 +210,11 @@
     <div class="quest-card" id="q1-card">
       <div class="quest-header"><span class="quest-num">1</span><span style="font-weight:700;">快速口算</span></div>
 <div class="quest-row">
-        <span class="quest-math">23 ＋ 13</span>
+        <span class="quest-math">5 × 2（小口诀）</span>
       </div>
       <div class="quest-row">
         <span class="quest-math">答案是：</span>
-        <input type="number" class="answer-input" id="q1" data-answer="36" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
+        <input type="number" class="answer-input" id="q1" data-answer="10" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q1-fb"></div>
     </div>
@@ -223,23 +223,24 @@
     <div class="quest-card" id="q2-card">
       <div class="quest-header"><span class="quest-num">2</span><span style="font-weight:700;">快速口算</span></div>
 <div class="quest-row">
-        <span class="quest-math">71 ＋ 17</span>
+        <span class="quest-math">6 × 5（口诀）</span>
       </div>
       <div class="quest-row">
         <span class="quest-math">答案是：</span>
-        <input type="number" class="answer-input" id="q2" data-answer="88" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
+        <input type="number" class="answer-input" id="q2" data-answer="30" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q2-fb"></div>
     </div>
 
     <!-- Q3 -->
     <div class="quest-card" id="q3-card">
-      <div class="quest-header"><span class="quest-num">3</span><span style="font-weight:700;">比一比</span></div>
-<div class="quest-scene"><strong>56</strong> 和 <strong>48</strong>，哪个大？</div>
-      <div class="options-group" id="q3-options">
-        <div class="option-card"><input type="radio" name="q3" id="q3-a" value="a"><label for="q3-a">左边大</label></div>
-        <div class="option-card"><input type="radio" name="q3" id="q3-b" value="b"><label for="q3-b">48 大</label></div>
-        <div class="option-card"><input type="radio" name="q3" id="q3-c" value="c"><label for="q3-c">一样大</label></div>
+      <div class="quest-header"><span class="quest-num">3</span><span style="font-weight:700;">括号里填几</span></div>
+<div class="quest-row">
+        <span class="quest-math">( ? ) × 7 = 42，括号里应该填几？</span>
+      </div>
+      <div class="quest-row">
+        <span class="quest-math">答案是：</span>
+        <input type="number" class="answer-input" id="q3" data-answer="6" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q3-fb"></div>
     </div>
@@ -253,29 +254,24 @@
 
     <!-- Q4 -->
     <div class="quest-card" id="q4-card">
-      <div class="quest-header"><span class="quest-num">4</span><span style="font-weight:700;">数字拆分</span></div>
-<div class="quest-scene">用两个数相加得到 22，可以是几加几？</div>
+      <div class="quest-header"><span class="quest-num">4</span><span style="font-weight:700;">找规律填数</span></div>
+<div class="quest-scene">7，10，17，27，下一个数是几？</div>
       <div class="quest-row">
-        <span class="quest-math">(___) ＋ (___) = 22</span>
-      </div>
-      <div class="quest-row">
-        <span class="quest-math">第一个数：</span>
-        <input type="number" class="answer-input dual-a" id="q4a" data-target="22" min="1" max="99" inputmode="numeric" autocomplete="off" oninput="checkDual(this)" onblur="checkDual(this)">
-        <span class="quest-math" style="margin-left:16px;">第二个数：</span>
-        <input type="number" class="answer-input dual-b" id="q4b" data-target="22" min="1" max="99" inputmode="numeric" autocomplete="off" oninput="checkDual(this)" onblur="checkDual(this)">
+        <span class="quest-math">答案是：</span>
+        <input type="number" class="answer-input" id="q4" data-answer="44" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q4-fb"></div>
     </div>
 
     <!-- Q5 -->
     <div class="quest-card" id="q5-card">
-      <div class="quest-header"><span class="quest-num">5</span><span style="font-weight:700;">找不同</span></div>
-<div class="quest-scene">找一找，下面哪个和其他不一样？<br>👕 上衣 👖 裤子 👟 鞋子 🍕 披萨</div>
+      <div class="quest-header"><span class="quest-num">5</span><span style="font-weight:700;">周期问题</span></div>
+<div class="quest-scene">一串彩灯按 🔵 🔴 🟢 🟡 的顺序不断重复排列，一共有几十盏。第 47 盏灯是什么颜色？</div>
       <div class="options-group" id="q5-options">
-        <div class="option-card"><input type="radio" name="q5" id="q5-a" value="a"><label for="q5-a">👕 上衣</label></div>
-        <div class="option-card"><input type="radio" name="q5" id="q5-b" value="b"><label for="q5-b">👖 裤子</label></div>
-        <div class="option-card"><input type="radio" name="q5" id="q5-c" value="c"><label for="q5-c">👟 鞋子</label></div>
-        <div class="option-card"><input type="radio" name="q5" id="q5-d" value="d"><label for="q5-d">🍕 披萨</label></div>
+        <div class="option-card"><input type="radio" name="q5" id="q5-A" value="A"><label for="q5-A">蓝灯</label></div>
+        <div class="option-card"><input type="radio" name="q5" id="q5-B" value="B"><label for="q5-B">红灯</label></div>
+        <div class="option-card"><input type="radio" name="q5" id="q5-C" value="C"><label for="q5-C">绿灯</label></div>
+        <div class="option-card"><input type="radio" name="q5" id="q5-D" value="D"><label for="q5-D">黄灯</label></div>
       </div>
       <div class="feedback" id="q5-fb"></div>
     </div>
@@ -283,11 +279,11 @@
     <!-- Q6 -->
     <div class="quest-card" id="q6-card">
       <div class="quest-header"><span class="quest-num">6</span><span style="font-weight:700;">推理链</span></div>
-<div class="quest-scene">西瓜说："我比哈密瓜重。"<br>菠萝说："我比西瓜轻，但比哈密瓜重。"<br>请问：谁最轻？</div>
+<div class="quest-scene">小猴跳了4下，小兔比小猴少跳1下，<br>小熊比小兔多跳3下。<br>请问：谁跳的次数最少？</div>
       <div class="options-group" id="q6-options">
-        <div class="option-card"><input type="radio" name="q6" id="q6-a" value="a"><label for="q6-a">🍉 西瓜</label></div>
-        <div class="option-card"><input type="radio" name="q6" id="q6-b" value="b"><label for="q6-b">🍍 菠萝</label></div>
-        <div class="option-card"><input type="radio" name="q6" id="q6-c" value="c"><label for="q6-c">🍈 哈密瓜</label></div>
+        <div class="option-card"><input type="radio" name="q6" id="q6-a" value="a"><label for="q6-a">🐵 小猴</label></div>
+        <div class="option-card"><input type="radio" name="q6" id="q6-b" value="b"><label for="q6-b">🐰 小兔</label></div>
+        <div class="option-card"><input type="radio" name="q6" id="q6-c" value="c"><label for="q6-c">🐻 小熊</label></div>
       </div>
       <div class="feedback" id="q6-fb"></div>
     </div>
@@ -303,47 +299,48 @@
     <div class="quest-card" id="q7-card">
       <div class="quest-header"><span class="quest-num">7</span><span style="font-weight:700;">括号里填几</span></div>
 <div class="quest-row">
-        <span class="quest-math">80 - ( ? ) = 50，括号里应该填几？</span>
+        <span class="quest-math">7 × ( ? ) = 14，括号里应该填几？</span>
       </div>
       <div class="quest-row">
         <span class="quest-math">答案是：</span>
-        <input type="number" class="answer-input" id="q7" data-answer="30" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
+        <input type="number" class="answer-input" id="q7" data-answer="2" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q7-fb"></div>
     </div>
 
     <!-- Q8 -->
     <div class="quest-card" id="q8-card">
-      <div class="quest-header"><span class="quest-num">8</span><span style="font-weight:700;">判断对错</span></div>
-<div class="quest-scene">判断对错：<strong>20 - 7 = 13</strong></div>
-      <div class="options-group" id="q8-options">
-        <div class="option-card"><input type="radio" name="q8" id="q8-a" value="a"><label for="q8-a">✅ 对</label></div>
-        <div class="option-card"><input type="radio" name="q8" id="q8-b" value="b"><label for="q8-b">❌ 错</label></div>
+      <div class="quest-header"><span class="quest-num">8</span><span style="font-weight:700;">倍数问题</span></div>
+<div class="quest-scene">小象摘了 36 个桃子🍑，正好是小猴摘的 4 倍。</div>
+      <div class="quest-scene">小猴摘了几个桃子？</div>
+      <div class="quest-row">
+        <span class="quest-math">答案是：</span>
+        <input type="number" class="answer-input" id="q8" data-answer="9" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q8-fb"></div>
     </div>
 
     <!-- Q9 -->
     <div class="quest-card" id="q9-card">
-      <div class="quest-header"><span class="quest-num">9</span><span style="font-weight:700;">应用题</span></div>
-<div class="quest-scene">小华有 59 元零花钱 🪙<br>买铅笔花了 20 元<br>帮爸爸洗车挣了 6 元</div>
-      <div class="quest-scene">小华有几元钱？</div>
+      <div class="quest-header"><span class="quest-num">9</span><span style="font-weight:700;">乘法应用题</span></div>
+<div class="quest-scene">每个小朋友分到 9 块饼干🍪，一共分给了 9 个小朋友。</div>
+      <div class="quest-scene">原来有几块饼干？</div>
       <div class="quest-row">
         <span class="quest-math">答案是：</span>
-        <input type="number" class="answer-input" id="q9" data-answer="45" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
+        <input type="number" class="answer-input" id="q9" data-answer="81" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q9-fb"></div>
     </div>
 
     <!-- Q10 -->
     <div class="quest-card" id="q10-card">
-      <div class="quest-header"><span class="quest-num">10</span><span style="font-weight:700;">连加连减</span></div>
+      <div class="quest-header"><span class="quest-num">10</span><span style="font-weight:700;">乘加乘减</span></div>
 <div class="quest-row">
-        <span class="quest-math">20 ＋ 8 － 12</span>
+        <span class="quest-math">2 × 5 － 2</span>
       </div>
       <div class="quest-row">
         <span class="quest-math">答案是：</span>
-        <input type="number" class="answer-input" id="q10" data-answer="16" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
+        <input type="number" class="answer-input" id="q10" data-answer="8" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q10-fb"></div>
     </div>
@@ -358,15 +355,15 @@
     <!-- Q11 -->
     <div class="quest-card" id="q11-card">
       <div class="quest-header"><span class="quest-num">11</span><span style="font-weight:700;">数图形</span></div>
-<div class="quest-scene">数一数，下面一共有多少个 🔴 ？</div>
+<div class="quest-scene">数一数，下面一共有多少个 🟡 ？</div>
       <div class="shape-grid">
-        <div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div><div class="shape-item">🔴</div>
+        <div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div><div class="shape-item">🟡</div>
       </div>
       <div class="options-group" id="q11-options">
-        <div class="option-card"><input type="radio" name="q11" id="q11-a" value="a"><label for="q11-a">16 个</label></div>
-        <div class="option-card"><input type="radio" name="q11" id="q11-b" value="b"><label for="q11-b">17 个</label></div>
-        <div class="option-card"><input type="radio" name="q11" id="q11-c" value="c"><label for="q11-c">18 个</label></div>
-        <div class="option-card"><input type="radio" name="q11" id="q11-d" value="d"><label for="q11-d">20 个</label></div>
+        <div class="option-card"><input type="radio" name="q11" id="q11-a" value="a"><label for="q11-a">11 个</label></div>
+        <div class="option-card"><input type="radio" name="q11" id="q11-b" value="b"><label for="q11-b">12 个</label></div>
+        <div class="option-card"><input type="radio" name="q11" id="q11-c" value="c"><label for="q11-c">13 个</label></div>
+        <div class="option-card"><input type="radio" name="q11" id="q11-d" value="d"><label for="q11-d">14 个</label></div>
       </div>
       <div class="feedback" id="q11-fb"></div>
     </div>
@@ -374,11 +371,11 @@
     <!-- Q12 -->
     <div class="quest-card" id="q12-card">
       <div class="quest-header"><span class="quest-num">12</span><span style="font-weight:700;">思维应用题</span></div>
-<div class="quest-scene">小明 6 点开始写作业 ✏️<br>写了 2 个小时</div>
-      <div class="quest-scene">几点写完的？</div>
+<div class="quest-scene">小朋友们排队领新书 📚<br>小刚前面有 18 个人<br>后面有 22 个人</div>
+      <div class="quest-scene">这一队一共有几个小朋友？</div>
       <div class="quest-row">
         <span class="quest-math">答案是：</span>
-        <input type="number" class="answer-input" id="q12" data-answer="8" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
+        <input type="number" class="answer-input" id="q12" data-answer="41" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q12-fb"></div>
     </div>
@@ -401,7 +398,7 @@
   <!-- 教练笔记 -->
   <div class="coach-notes">
     <h3>📝 教练笔记（家长参考）</h3>
-    <p style="font-size:13px;color:var(--text-light);line-height:1.8;">⚡ 热身：帮助孩子快速进入状态。🧩 逻辑推理：鼓励孩子画图理解。🔢 数感计算：注意运算顺序，从左到右。👁️ 空间观察：教孩子有序计数，避免遗漏或重复。</p>
+    <p style="font-size:13px;color:var(--text-light);line-height:1.8;">⚡ 本周进入二年级水平：表内乘法。口诀不熟的题让孩子用"几个几相加"验证。🧩 周期问题（彩灯）是重点：先找出一组几个，再用除法。🔢 乘加乘减必须先算乘法。倍数问题：3倍就是3个那么多，用乘法。</p>
   </div>
 
   <div style="text-align:center;font-size:13px;color:var(--text-light);padding:24px 0;">🧠 思维训练营 · 每日冲刺 &nbsp;|&nbsp; 坚持每天练，思维更灵活！💪</div>
@@ -573,13 +570,13 @@ const TOTAL = 12;
 let correctCount = 0;
 const checked = new Set();
 
-const answers = {"q1": "36", "q2": "88", "q3": "a", "q4": "20+2", "q5": "d", "q6": "c", "q7": "30", "q8": "a", "q9": "45", "q10": "16", "q11": "c", "q12": "8"};
+const answers = {"q1": "10", "q2": "30", "q3": "6", "q4": "44", "q5": "C", "q6": "b", "q7": "2", "q8": "9", "q9": "81", "q10": "8", "q11": "c", "q12": "41"};
 
 const acceptAnswers = {};
 
-const dualTargets = {"q4": 22};
+const dualTargets = {};
 
-const explanations = {"q1": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是36。"}, "q2": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是88。"}, "q3": {"ok": "选择正确！左边大🎉", "fix": "正确答案是：左边大"}, "q4": {"ok": "两个数相加等于22，拆分正确！🎉", "fix": "两个数相加必须等于22。"}, "q5": {"ok": "找对了！🍕 披萨🎉", "fix": "正确答案是🍕 披萨，注意分类标准。"}, "q6": {"ok": "选择正确！哈密瓜最轻🎉", "fix": "正确答案是：哈密瓜最轻"}, "q7": {"ok": "括号里填30，完全正确！🎉", "fix": "用逆运算：80 - ( ? ) = 50，括号里应该填几？，答案是30。"}, "q8": {"ok": "选择正确！正确🎉", "fix": "正确答案是：正确"}, "q9": {"ok": "答案是45，完全正确！🎉", "fix": "仔细阅读题目，答案是45。"}, "q10": {"ok": "16，从左到右计算正确！🎉", "fix": "从左到右一步步算，答案是16。"}, "q11": {"ok": "数对了！一共c个🎉", "fix": "仔细数一数，一共有c个。可以用\"划掉法\"避免重复。"}, "q12": {"ok": "答案是8，完全正确！🎉", "fix": "仔细阅读题目，一步步计算，答案是8。"}};
+const explanations = {"q1": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是10。"}, "q2": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是30。"}, "q3": {"ok": "括号里填6，完全正确！🎉", "fix": "用逆运算：( ? ) × 7 = 42，括号里应该填几？，答案是6。"}, "q4": {"ok": "44！规律找得很准！🎉", "fix": "仔细观察数列的规律，下一个数是44。"}, "q5": {"ok": "选择正确！每 4 盏为一组，47 ÷ 4 商 11 余 3，所以第 47 盏是每组第 3 盏——绿灯🎉", "fix": "正确答案是：每 4 盏为一组，47 ÷ 4 商 11 余 3，所以第 47 盏是每组第 3 盏——绿灯"}, "q6": {"ok": "选择正确！小兔最少🎉", "fix": "正确答案是：小兔最少"}, "q7": {"ok": "括号里填2，完全正确！🎉", "fix": "用逆运算：7 × ( ? ) = 14，括号里应该填几？，答案是2。"}, "q8": {"ok": "答案是9，完全正确！🎉", "fix": "仔细阅读题目，答案是9。"}, "q9": {"ok": "答案是81，完全正确！🎉", "fix": "仔细阅读题目，答案是81。"}, "q10": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是8。"}, "q11": {"ok": "数对了！一共c个🎉", "fix": "仔细数一数，一共有c个。可以用\"划掉法\"避免重复。"}, "q12": {"ok": "答案是41，完全正确！🎉", "fix": "仔细阅读题目，一步步计算，答案是41。"}};
 
 function getInputValue(qId) {
   const input = document.getElementById(qId);
