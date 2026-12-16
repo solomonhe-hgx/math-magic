@@ -366,11 +366,11 @@
     <!-- Q12 -->
     <div class="quest-card" id="q12-card">
       <div class="quest-header"><span class="quest-num">12</span><span style="font-weight:700;">思维应用题</span></div>
-<div class="quest-scene">小明从第 4 层开始下楼 🏗️<br>下了 5 层</div>
+<div class="quest-scene">小明从第 4 层开始下楼 🏗️<br>下了 2 层</div>
       <div class="quest-scene">现在小明在第几层？</div>
       <div class="quest-row">
         <span class="quest-math">答案是：</span>
-        <input type="number" class="answer-input" id="q12" data-answer="-1" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
+        <input type="number" class="answer-input" id="q12" data-answer="2" min="0" max="99" inputmode="numeric" autocomplete="off" oninput="checkSingle(this)" onblur="checkSingle(this)">
       </div>
       <div class="feedback" id="q12-fb"></div>
     </div>
@@ -565,13 +565,13 @@ const TOTAL = 12;
 let correctCount = 0;
 const checked = new Set();
 
-const answers = {"q1": "55", "q2": "133", "q3": "30", "q4": "14", "q5": "a", "q6": "b", "q7": "9", "q8": "c", "q9": "21", "q10": "2", "q11": "a", "q12": "-1"};
+const answers = {"q1": "55", "q2": "133", "q3": "30", "q4": "14", "q5": "a", "q6": "b", "q7": "9", "q8": "c", "q9": "21", "q10": "2", "q11": "a", "q12": "2"};
 
 const acceptAnswers = {};
 
 const dualTargets = {};
 
-const explanations = {"q1": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是55。"}, "q2": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是133。"}, "q3": {"ok": "括号里填30，完全正确！🎉", "fix": "用逆运算：( ? ) + 15 = 45，括号里应该填几？，答案是30。"}, "q4": {"ok": "14！规律找得很准！🎉", "fix": "仔细观察数列的规律，下一个数是14。"}, "q5": {"ok": "选择正确！🌹 玫瑰🎉", "fix": "正确答案是：🌹 玫瑰"}, "q6": {"ok": "选择正确！乙班最少🎉", "fix": "正确答案是：乙班最少"}, "q7": {"ok": "9，从左到右计算正确！🎉", "fix": "从左到右一步步算，答案是9。"}, "q8": {"ok": "选择正确！9 + 13 结果最大🎉", "fix": "分别计算三个算式，9 + 13 的结果最大。"}, "q9": {"ok": "答案是21，完全正确！🎉", "fix": "仔细阅读题目，答案是21。"}, "q10": {"ok": "括号里填2，完全正确！🎉", "fix": "想口诀或用连加检查：3 × ( ? ) = 6，括号里应该填几？，答案是2。"}, "q11": {"ok": "选择正确！🎉", "fix": "正确答案是："}, "q12": {"ok": "答案是-1，完全正确！🎉", "fix": "仔细阅读题目，一步步计算，答案是-1。"}};
+const explanations = {"q1": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是55。"}, "q2": {"ok": "答对了！太棒了！🎉", "fix": "正确答案是133。"}, "q3": {"ok": "括号里填30，完全正确！🎉", "fix": "用逆运算：( ? ) + 15 = 45，括号里应该填几？，答案是30。"}, "q4": {"ok": "14！规律找得很准！🎉", "fix": "仔细观察数列的规律，下一个数是14。"}, "q5": {"ok": "选择正确！🌹 玫瑰🎉", "fix": "正确答案是：🌹 玫瑰"}, "q6": {"ok": "选择正确！乙班最少🎉", "fix": "正确答案是：乙班最少"}, "q7": {"ok": "9，从左到右计算正确！🎉", "fix": "从左到右一步步算，答案是9。"}, "q8": {"ok": "选择正确！9 + 13 结果最大🎉", "fix": "分别计算三个算式，9 + 13 的结果最大。"}, "q9": {"ok": "答案是21，完全正确！🎉", "fix": "仔细阅读题目，答案是21。"}, "q10": {"ok": "括号里填2，完全正确！🎉", "fix": "想口诀或用连加检查：3 × ( ? ) = 6，括号里应该填几？，答案是2。"}, "q11": {"ok": "选择正确！🎉", "fix": "正确答案是："}, "q12": {"ok": "答案是2，完全正确！🎉", "fix": "仔细阅读题目，一步步计算，答案是2。"}};
 
 function getInputValue(qId) {
   const input = document.getElementById(qId);
